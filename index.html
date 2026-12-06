@@ -661,6 +661,9 @@
     .contest-box input, .contest-box textarea { margin-bottom: 12px; }
     .contest-box input[type="checkbox"] { width: 20px; height: 20px; margin: 0; flex-shrink: 0; accent-color: var(--red); }
     .contest-row { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; }
+    .contest-row-names { grid-template-columns: 1.3fr 1.3fr 0.8fr; }
+    .names-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media(max-width:600px){ .contest-row-names { grid-template-columns: 1fr 1fr; } .contest-row-names > div:last-child { grid-column: 1 / -1; } }
     .contest-consent { display: flex !important; gap: 8px; align-items: flex-start; font-weight: 400 !important; line-height: 1.4; margin-bottom: 12px !important; }
     .contest-consent a, .contest-box a { color: var(--red); }
     .contest-box .signup-priv { color: #555; font-size: 0.8rem; }
@@ -788,10 +791,14 @@
           <form id="cform" onsubmit="doContest(event)">
             <h3>טופס השתתפות</h3>
             <p class="contest-twostep">משתתפים בשני שלבים: <strong>1.</strong> ממלאים את הטופס כאן. <strong>2.</strong> שולחים את הציור במייל (אחרי השליחה נראה לכם בדיוק איך).</p>
-            <div class="contest-row">
+            <div class="contest-row contest-row-names">
               <div>
                 <label for="c-name">השם הפרטי של הילד</label>
                 <input id="c-name" type="text" name="child" maxlength="40" autocomplete="off" required>
+              </div>
+              <div>
+                <label for="c-last">שם המשפחה</label>
+                <input id="c-last" type="text" name="last" maxlength="40" autocomplete="off" required>
               </div>
               <div>
                 <label for="c-age">גיל</label>
@@ -841,6 +848,10 @@
             <p>נעדכן אתכם על כל פרק חדש שיוצא. תודה על הבקשה - קוראים כל אחת.</p>
           </div>
           <form id="sform" onsubmit="doSubscribe(event)">
+            <div class="names-row">
+              <input type="text" name="first" placeholder="השם הפרטי של הילד" maxlength="40" required>
+              <input type="text" name="last" placeholder="שם המשפחה" maxlength="40" required>
+            </div>
             <input type="email" name="email" placeholder="כתובת מייל" required>
             <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" placeholder="">
             <textarea name="message" placeholder="הבקשה שלכם לפרק (או סתם מילה טובה)" rows="3"></textarea>
@@ -1098,9 +1109,12 @@ function doSubscribe(e){
   const f=document.getElementById("sform"), ok=document.getElementById("ok");
   const btn=f.querySelector("button");
   btn.disabled=true; btn.textContent="שולח...";
-  const _msg=f.querySelector('[name="message"]').value;
+  const _first=f.querySelector('[name="first"]').value.trim(), _last=f.querySelector('[name="last"]').value.trim();
+  const _name=(_first+' '+_last).trim();   /* אייל 6.12.2026: בכל טופס שם פרטי + שם משפחה של הילד */
+  const _msg='שם הילד: '+_name+' | '+f.querySelector('[name="message"]').value;
   fetch(GAS_URL,{method:"POST",mode:"no-cors",body:JSON.stringify({
     type:'subscribe',         /* ה-GAS החדש (פרוס 14/09/2026) מטפל ב-subscribe */
+    name:_name,               /* נוחת בעמודה "שם" בגיליון ובסמוב */
     email:f.querySelector('[name="email"]').value,
     message:_msg,             /* נוחת בעמודה "בקשה / הודעה" בגיליון */
     website:f.querySelector('[name="website"]').value   /* honeypot: חייב להישאר ריק. מלא = בוט */
@@ -1129,7 +1143,7 @@ function doContest(e){
   e.preventDefault();
   const f = document.getElementById('cform');
   const v = n => (f.querySelector('[name="' + n + '"]').value || '').trim();
-  const email = v('email'), child = v('child');
+  const email = v('email'), child = (v('child') + ' ' + v('last')).trim();   /* שם פרטי + שם משפחה */
   const warn = document.getElementById('contest-warn');
   let last = {};
   try { last = JSON.parse(localStorage.getItem('contestLast') || '{}'); } catch(_) {}
@@ -1146,6 +1160,7 @@ function doContest(e){
               ' | פרק אהוב: ' + v('episode') + ' | למה: ' + (v('why') || '(במייל / בהקלטה)') + ' | הורה אישר את התקנון: כן';
   fetch(GAS_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify({
     type: 'subscribe',
+    name: child,
     email: email,
     message: msg,
     website: f.querySelector('[name="website"]').value   /* honeypot */
