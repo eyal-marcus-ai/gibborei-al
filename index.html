@@ -628,6 +628,8 @@
       background: var(--red); color: #fff; border: 3px solid var(--ink);
       font-weight: 900; font-size: 0.85rem; padding: 2px 12px;
     }
+    .contest-prize { display: flex; gap: 16px; align-items: center; }
+    .contest-poster { width: 104px; height: auto; flex: none; border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
     .contest-prize p { font-size: 1.05rem; line-height: 1.45; }
     .contest-prize .contest-small { color: #333; margin-top: 4px; font-size: 0.85rem; }
     .contest-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
@@ -751,8 +753,11 @@
 
         <div class="contest-prize">
           <span class="contest-prize-tag">הפרס</span>
-          <p><strong>4 זוכים, וכל אחד מקבל זוג כרטיסים</strong> ל"אבנג'רס: דומסדיי" ביס פלאנט.</p>
-          <p class="contest-small">בכל סניף של יס פלאנט, כולל אולמות 4DX. הכרטיסים באדיבות יס פלאנט.</p>
+          <img class="contest-poster" src="images/doomsday-poster.jpg" alt="פוסטר הסרט הנוקמים: עלייתו של ד&quot;ר דום" width="300" height="444" loading="lazy">
+          <div class="contest-prize-txt">
+            <p><strong>4 זוכים, וכל אחד מקבל זוג כרטיסים</strong> ל"אבנג'רס: דומסדיי" בפלאנט.</p>
+            <p class="contest-small">בכל סניף של פלאנט, כולל אולמות 4DX. הכרטיסים באדיבות רשת פלאנט.</p>
+          </div>
         </div>
 
         <ol class="contest-steps">
