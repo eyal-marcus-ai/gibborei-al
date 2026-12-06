@@ -629,6 +629,7 @@
       font-weight: 900; font-size: 0.85rem; padding: 2px 12px;
     }
     .contest-prize { display: flex; gap: 16px; align-items: center; }
+    .contest-twostep { font-size: 0.9rem; line-height: 1.5; margin: -4px 0 12px; }
     .contest-poster { width: 104px; height: auto; flex: none; border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
     .contest-prize p { font-size: 1.05rem; line-height: 1.45; }
     .contest-prize .contest-small { color: #333; margin-top: 4px; font-size: 0.85rem; }
@@ -778,13 +779,14 @@
       <div class="contest-form-wrap">
         <div class="signup-box contest-box">
           <div class="contest-ok" id="contest-ok" role="status">
-            <p class="t">נכנסתם לתחרות!</p>
-            <p><strong>עכשיו הכי חשוב:</strong> תשלחו את הציור (ואם יש, גם הקלטה או סרטון) <span style="white-space:nowrap">ל-<a class="contest-mail" href="mailto:themarcuss@gmail.com">themarcuss@gmail.com</a>,</span> עם הנושא <strong id="contest-ok-subject">תחרות ציורים - השם של הילד</strong>.</p>
+            <p class="t">שלב 1 עבר!</p>
+            <p><strong>עכשיו שלב 2, הכי חשוב:</strong> תשלחו את הציור (ואם יש, גם הקלטה או סרטון) <span style="white-space:nowrap">ל-<a class="contest-mail" href="mailto:themarcuss@gmail.com">themarcuss@gmail.com</a>,</span> עם הנושא <strong id="contest-ok-subject">תחרות ציורים - השם של הילד</strong>.</p>
             <p>בלי הציור אי אפשר לזכות.</p>
             <a class="contest-mailbtn" id="contest-ok-mail" href="mailto:themarcuss@gmail.com">לשליחת הציור במייל</a>
           </div>
           <form id="cform" onsubmit="doContest(event)">
             <h3>טופס השתתפות</h3>
+            <p class="contest-twostep">משתתפים בשני שלבים: <strong>1.</strong> ממלאים את הטופס כאן. <strong>2.</strong> שולחים את הציור במייל (אחרי השליחה נראה לכם בדיוק איך).</p>
             <div class="contest-row">
               <div>
                 <label for="c-name">השם הפרטי של הילד</label>
@@ -807,9 +809,8 @@
             <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" placeholder="">
             <label class="contest-consent"><input type="checkbox" name="consent" required> <span>הורה ממלא את הטופס ומסכים ל<a href="takanon.html" target="_blank">תקנון התחרות</a></span></label>
             <div class="contest-warn" id="contest-warn" role="alert"></div>
-            <button type="submit" class="signup-sub">שליחה לתחרות</button>
+            <button type="submit" class="signup-sub">שלב 1: שליחת הטופס</button>
             <p class="signup-priv">השליחה מצרפת גם לעדכוני הפודקאסט במייל, אפשר להסיר בכל רגע.</p>
-            <a class="contest-mailbtn" href="mailto:themarcuss@gmail.com?subject=%D7%AA%D7%97%D7%A8%D7%95%D7%AA%20%D7%A6%D7%99%D7%95%D7%A8%D7%99%D7%9D%20-%20">כבר מילאתם? לשליחת הציור במייל</a>
           </form>
         </div>
       </div>
