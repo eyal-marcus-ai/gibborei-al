@@ -592,6 +592,98 @@
     .rv-pp-save:hover { background: #333; }
     .rv-pp-cancel { background: #f5f5f5; border: 2px solid #ccc; border-radius: 4px; font-family: 'Heebo', sans-serif; font-size: 0.85rem; padding: 8px 12px; cursor: pointer; }
     #rv-ovl { position: fixed; inset: 0; z-index: 999998; display: none; }
+
+    /* ══ DRAWING CONTEST (עד 12.12.2026) ══ */
+    .hdr-nav .hdr-contest { background: var(--yellow); color: var(--ink); border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+    .hdr-nav .hdr-contest:hover { background: #ffc53d; color: var(--ink); }
+    .contest {
+      background-color: var(--dark);
+      background-image: radial-gradient(circle, rgba(255,255,255,0.07) 1.6px, transparent 1.6px);
+      background-size: 13px 13px;
+      color: #fff; margin-bottom: 14px; padding: 36px 40px 34px; scroll-margin-top: 84px;
+    }
+    .contest-burst {
+      position: absolute; top: 4px; left: 0; z-index: 3;
+      font-family: 'Bangers', cursive; font-size: 2.6rem; letter-spacing: 3px; line-height: 1;
+      color: var(--yellow); background: var(--red); padding: 14px 18px 10px;
+      border: 4px solid var(--ink); box-shadow: 4px 4px 0 var(--ink);
+      transform: rotate(-9deg); pointer-events: none;
+    }
+    .contest-info { position: relative; }
+    .contest-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 30px; align-items: start; position: relative; z-index: 2; }
+    .contest-cap { text-align: right; font-family: 'Bangers', cursive; font-size: 0.8rem; letter-spacing: 5px; color: var(--yellow); display: block; margin-bottom: 6px; opacity: .8; }
+    .contest-h2 {
+      font-family: 'Heebo', sans-serif; font-weight: 900;
+      font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1; color: var(--yellow); margin-bottom: 12px;
+    }
+    .contest-lead { font-size: 1.15rem; font-weight: 700; line-height: 1.5; color: #fff; margin-bottom: 18px; max-width: 560px; }
+    .contest-lead strong { color: var(--yellow); }
+    .contest-prize {
+      background: var(--yellow); color: var(--ink);
+      border: var(--b); box-shadow: 5px 5px 0 var(--red);
+      padding: 16px 18px 14px; margin-bottom: 20px; position: relative;
+    }
+    .contest-prize-tag {
+      position: absolute; top: -14px; right: 14px;
+      background: var(--red); color: #fff; border: 3px solid var(--ink);
+      font-weight: 900; font-size: 0.85rem; padding: 2px 12px;
+    }
+    .contest-prize p { font-size: 1.05rem; line-height: 1.45; }
+    .contest-prize .contest-small { color: #333; margin-top: 4px; font-size: 0.85rem; }
+    .contest-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+    .contest-steps li {
+      display: flex; gap: 12px; align-items: flex-start;
+      background: rgba(255,255,255,0.07); border: 2px solid rgba(255,255,255,0.16);
+      border-radius: 8px; padding: 12px 14px; font-size: 0.98rem; line-height: 1.5;
+    }
+    .contest-steps b {
+      flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
+      background: var(--cyan); color: #fff; border: 3px solid var(--ink); box-shadow: 2px 2px 0 var(--ink);
+      font-family: 'Bangers', cursive; font-size: 1.3rem; display: flex; align-items: center; justify-content: center;
+    }
+    .contest-steps strong { color: var(--yellow); }
+    .contest a { color: var(--yellow); font-weight: 700; }
+    .contest-mail { overflow-wrap: anywhere; }
+    .contest-note { font-size: 0.9rem; color: rgba(255,255,255,0.75); margin-bottom: 16px; }
+    .contest-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+    .contest-meta div {
+      background: #fff; color: var(--ink); border: 3px solid var(--ink); box-shadow: 3px 3px 0 var(--red);
+      padding: 10px 12px; font-size: 0.88rem; font-weight: 700; line-height: 1.4;
+    }
+    .contest-meta span { display: block; font-size: 0.72rem; font-weight: 900; color: var(--red); letter-spacing: .5px; margin-bottom: 2px; }
+    .contest-small { font-size: 0.82rem; line-height: 1.55; color: rgba(255,255,255,0.7); }
+    .contest-box { color: var(--ink); }
+    .contest-box h3 { font-size: 1.35rem; font-weight: 900; margin-bottom: 10px; }
+    .contest-box label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 4px; }
+    .contest-box input, .contest-box textarea { margin-bottom: 12px; }
+    .contest-box input[type="checkbox"] { width: 20px; height: 20px; margin: 0; flex-shrink: 0; accent-color: var(--red); }
+    .contest-row { display: grid; grid-template-columns: 2fr 1fr; gap: 10px; }
+    .contest-consent { display: flex !important; gap: 8px; align-items: flex-start; font-weight: 400 !important; line-height: 1.4; margin-bottom: 12px !important; }
+    .contest-consent a, .contest-box a { color: var(--red); }
+    .contest-box .signup-priv { color: #555; font-size: 0.8rem; }
+    .contest-mailbtn {
+      display: block; text-align: center; margin-top: 10px; padding: 11px;
+      background: var(--cyan); color: #fff !important; text-decoration: none;
+      border: var(--b); border-radius: 5px; box-shadow: 4px 4px 0 #111;
+      font-weight: 900; font-size: 0.95rem; transition: all .1s;
+    }
+    .contest-mailbtn:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 #111; }
+    .contest-warn { display: none; background: #fff3cd; border: 2px solid var(--orange); border-radius: 5px; padding: 8px 10px; font-size: 0.85rem; margin-bottom: 10px; }
+    .contest-ok { display: none; padding: 6px 2px; }
+    .contest-ok .t { font-size: 1.6rem; font-weight: 900; margin-bottom: 8px; }
+    .contest-ok p { font-size: 1rem; line-height: 1.55; margin-bottom: 8px; }
+    @media(max-width:960px){
+      .contest-grid { grid-template-columns: 1fr; }
+      .contest-burst { font-size: 2rem; }
+    }
+    @media(max-width:600px){
+      .contest { padding: 64px 16px 20px; }
+      .contest-burst { top: -50px; left: 0; font-size: 1.6rem; padding: 10px 12px 7px; }
+      .contest-meta { grid-template-columns: 1fr; }
+      .contest-lead { font-size: 1.05rem; }
+      .contest-steps li { font-size: 0.93rem; padding: 10px 11px; }
+      .hdr-nav .hdr-contest { display: inline-block !important; font-size: 0.85rem; padding: 4px 10px; }
+    }
   </style>
 </head>
 <body>
@@ -609,6 +701,7 @@
     <span class="hdr-sfx" style="top:14px;left:10%;font-size:1.4rem;color:var(--ink);letter-spacing:6px;">★ ★ ★</span>
   </div>
   <nav class="hdr-nav">
+    <a href="#contest" class="hdr-contest">תחרות ציורים</a>
     <a href="#episodes">כל הפרקים</a>
     <a href="#about">מי אנחנו</a>
     <a href="#signup" class="hdr-cta">התראות</a>
@@ -646,6 +739,77 @@
     </div>
   </div>
 
+
+  <!-- ══ DRAWING CONTEST (פתוח עד 12.12.2026 23:59) ══ -->
+  <section class="panel contest" id="contest" aria-labelledby="contest-title">
+    <div class="contest-grid">
+      <div class="contest-info">
+        <div class="contest-burst" aria-hidden="true" dir="ltr">WIN!</div>
+        <span class="contest-cap" dir="ltr">DRAWING CONTEST</span>
+        <h2 class="contest-h2" id="contest-title">תחרות ציורים!</h2>
+        <p class="contest-lead">תציירו את גיבור העל (או נבל העל) שאתם הכי אוהבים, ותוכלו לזכות בכרטיסים ל<strong>אבנג'רס: דומסדיי</strong>.</p>
+
+        <div class="contest-prize">
+          <span class="contest-prize-tag">הפרס</span>
+          <p><strong>4 זוכים, וכל אחד מקבל זוג כרטיסים</strong> ל"אבנג'רס: דומסדיי" ביס פלאנט.</p>
+          <p class="contest-small">בכל סניף של יס פלאנט, כולל אולמות 4DX. הכרטיסים באדיבות יס פלאנט.</p>
+        </div>
+
+        <ol class="contest-steps">
+          <li><b>1</b><div><strong>תציירו</strong> את הגיבור או הנבל שאתם הכי אוהבים (כן, גם נבל. לא, דוקטור דום לא מקבל בונוס).</div></li>
+          <li><b>2</b><div><strong>תספרו לנו</strong> למה דווקא הוא, ואיזה פרק של הפודקאסט הכי אהבתם. בכתב, בהודעה קולית או בסרטון. לבד או עם אבא או אמא.</div></li>
+          <li><b>3</b><div><strong>תשלחו</strong> את הפרטים בטופס כאן, ואת הציור במייל <span style="white-space:nowrap">ל-<a class="contest-mail" href="mailto:eyal@eyalmarcus.com?subject=%D7%AA%D7%97%D7%A8%D7%95%D7%AA%20%D7%A6%D7%99%D7%95%D7%A8%D7%99%D7%9D%20-%20">eyal@eyalmarcus.com</a>.</span></div></li>
+        </ol>
+        <p class="contest-note">שיפרתם את הציור עם AI? סבבה, רק תצרפו גם את הציור המקורי.</p>
+
+        <div class="contest-meta">
+          <div><span>עד מתי?</span>12.12.2026 בחצות (23:59)</div>
+          <div><span>מי שופט?</span>נועם וסול. הם בוחרים את הציורים הכי יפים והכי מיוחדים.</div>
+          <div><span>מתי מכריזים?</span>ב-13-14.12, והזוכים יקבלו מייל.</div>
+        </div>
+        <p class="contest-small">הסרט מדורג PG-13. אם הוא לא מתאים לגיל של הילד, אפשר לתת את הכרטיסים להורים (הם ישמחו, באמת). <a href="takanon.html">לתקנון התחרות</a></p>
+      </div>
+
+      <div class="contest-form-wrap">
+        <div class="signup-box contest-box">
+          <div class="contest-ok" id="contest-ok" role="status">
+            <p class="t">נכנסתם לתחרות!</p>
+            <p><strong>עכשיו הכי חשוב:</strong> תשלחו את הציור (ואם יש, גם הקלטה או סרטון) <span style="white-space:nowrap">ל-<a class="contest-mail" href="mailto:eyal@eyalmarcus.com">eyal@eyalmarcus.com</a>,</span> עם הנושא <strong id="contest-ok-subject">תחרות ציורים - השם של הילד</strong>.</p>
+            <p>בלי הציור אי אפשר לזכות.</p>
+            <a class="contest-mailbtn" id="contest-ok-mail" href="mailto:eyal@eyalmarcus.com">לשליחת הציור במייל</a>
+          </div>
+          <form id="cform" onsubmit="doContest(event)">
+            <h3>טופס השתתפות</h3>
+            <div class="contest-row">
+              <div>
+                <label for="c-name">השם הפרטי של הילד</label>
+                <input id="c-name" type="text" name="child" maxlength="40" autocomplete="off" required>
+              </div>
+              <div>
+                <label for="c-age">גיל</label>
+                <input id="c-age" type="number" name="age" min="2" max="18" inputmode="numeric" required>
+              </div>
+            </div>
+            <label for="c-email">המייל של ההורה</label>
+            <input id="c-email" type="email" name="email" autocomplete="email" required>
+            <label for="c-hero">הגיבור או הנבל שציירתם</label>
+            <input id="c-hero" type="text" name="hero" maxlength="60" required>
+            <label for="c-ep">הפרק שהכי אהבתם</label>
+            <input id="c-ep" type="text" name="episode" list="c-ep-list" maxlength="60" placeholder="תתחילו להקליד ותבחרו מהרשימה" required>
+            <datalist id="c-ep-list"></datalist>
+            <label for="c-why">למה דווקא הגיבור הזה? (אפשר גם לצרף הקלטה או סרטון למייל)</label>
+            <textarea id="c-why" name="why" rows="3" maxlength="1500"></textarea>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" placeholder="">
+            <label class="contest-consent"><input type="checkbox" name="consent" required> <span>הורה ממלא את הטופס ומסכים ל<a href="takanon.html" target="_blank">תקנון התחרות</a></span></label>
+            <div class="contest-warn" id="contest-warn" role="alert"></div>
+            <button type="submit" class="signup-sub">שליחה לתחרות</button>
+            <p class="signup-priv">השליחה מצרפת גם לעדכוני הפודקאסט במייל, אפשר להסיר בכל רגע.</p>
+            <a class="contest-mailbtn" href="mailto:eyal@eyalmarcus.com?subject=%D7%AA%D7%97%D7%A8%D7%95%D7%AA%20%D7%A6%D7%99%D7%95%D7%A8%D7%99%D7%9D%20-%20">כבר מילאתם? לשליחת הציור במייל</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ══ UNCLE BEN QUOTE ══ -->
   <div style="background:var(--ink);padding:48px 32px;text-align:center;margin-bottom:14px;border-bottom:4px solid var(--yellow);" data-reveal>
@@ -756,6 +920,7 @@
       <div>
         <a href="https://open.spotify.com/show/5YkuE0DFx4yseY10aLgg4U" target="_blank">ספוטיפיי</a>
         <a href="mailto:themarcuss@gmail.com">צרו קשר</a>
+        <a href="takanon.html">תקנון התחרות</a>
         <a href="#top">למעלה ↑</a>
       </div>
       <div class="fcopy">© 2026 נועם ואייל מרקוס</div>
@@ -933,6 +1098,58 @@ function doSubscribe(e){
     message:_msg,             /* נוחת בעמודה "בקשה / הודעה" בגיליון */
     website:f.querySelector('[name="website"]').value   /* honeypot: חייב להישאר ריק. מלא = בוט */
   })}).finally(()=>{ f.style.display="none"; ok.style.display="block"; });
+}
+
+/* ── DRAWING CONTEST (עד 12.12.2026) ──
+   משתמש באותו GAS בלי לשנות אותו: type:'subscribe' + כל פרטי התחרות ארוזים ב-message.
+   שימו לב: ה-GAS זורק בשקט מייל שכבר שלח בתוך 10 דקות, אז חוסמים את זה גם כאן עם הודעה ברורה. */
+const CONTEST_MAIL = 'eyal@eyalmarcus.com';
+const CONTEST_COOLDOWN_MS = 10 * 60 * 1000;
+(function fillContestEpisodes(){
+  const dl = document.getElementById('c-ep-list');
+  if (!dl || typeof episodes === 'undefined') return;
+  const seen = new Set();
+  episodes.forEach(ep => {
+    if (!ep || !ep.t || seen.has(ep.t)) return;
+    seen.add(ep.t);
+    const o = document.createElement('option'); o.value = ep.t; dl.appendChild(o);
+  });
+})();
+function contestMailto(child){
+  return 'mailto:' + CONTEST_MAIL + '?subject=' + encodeURIComponent('תחרות ציורים - ' + (child || ''));
+}
+function doContest(e){
+  e.preventDefault();
+  const f = document.getElementById('cform');
+  const v = n => (f.querySelector('[name="' + n + '"]').value || '').trim();
+  const email = v('email'), child = v('child');
+  const warn = document.getElementById('contest-warn');
+  let last = {};
+  try { last = JSON.parse(localStorage.getItem('contestLast') || '{}'); } catch(_) {}
+  if (last.email === email.toLowerCase() && Date.now() - last.at < CONTEST_COOLDOWN_MS) {
+    const mins = Math.ceil((CONTEST_COOLDOWN_MS - (Date.now() - last.at)) / 60000);
+    warn.textContent = 'שלחתם טופס מהמייל הזה לפני כמה דקות. יש לכם עוד ילד בתחרות? תחכו עוד ' + mins + ' דקות ותשלחו שוב (או תכתבו את הפרטים שלו במייל עם הציור).';
+    warn.style.display = 'block';
+    return;
+  }
+  warn.style.display = 'none';
+  const btn = f.querySelector('button[type="submit"]');
+  btn.disabled = true; btn.textContent = 'שולח...';
+  const msg = '🏆 תחרות ציורים | שם: ' + child + ' | גיל: ' + v('age') + ' | גיבור: ' + v('hero') +
+              ' | פרק אהוב: ' + v('episode') + ' | למה: ' + (v('why') || '(במייל / בהקלטה)') + ' | הורה אישר את התקנון: כן';
+  fetch(GAS_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify({
+    type: 'subscribe',
+    email: email,
+    message: msg,
+    website: f.querySelector('[name="website"]').value   /* honeypot */
+  })}).catch(()=>{}).finally(() => {
+    try { localStorage.setItem('contestLast', JSON.stringify({ email: email.toLowerCase(), at: Date.now() })); } catch(_) {}
+    document.getElementById('contest-ok-subject').textContent = 'תחרות ציורים - ' + child;
+    document.getElementById('contest-ok-mail').href = contestMailto(child);
+    f.style.display = 'none';
+    document.getElementById('contest-ok').style.display = 'block';
+    document.getElementById('contest-ok').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
 }
 
 /* ── SCROLL LOGO SHRINK ── */
