@@ -707,7 +707,6 @@
     <span class="hdr-sfx" style="top:14px;left:10%;font-size:1.4rem;color:var(--ink);letter-spacing:6px;">★ ★ ★</span>
   </div>
   <nav class="hdr-nav">
-    <a href="#contest" class="hdr-contest">תחרות ציורים</a>
     <a href="#episodes">כל הפרקים</a>
     <a href="#about">מי אנחנו</a>
     <a href="#signup" class="hdr-cta">התראות</a>
@@ -745,85 +744,6 @@
     </div>
   </div>
 
-
-  <!-- ══ DRAWING CONTEST (פתוח עד 12.12.2026 23:59) ══ -->
-  <section class="panel contest" id="contest" aria-labelledby="contest-title">
-    <div class="contest-grid">
-      <div class="contest-info">
-        <div class="contest-burst" aria-hidden="true" dir="ltr">WIN!</div>
-        <span class="contest-cap" dir="ltr">DRAWING CONTEST</span>
-        <h2 class="contest-h2" id="contest-title">תחרות ציורים!</h2>
-        <p class="contest-lead">תציירו את גיבור העל (או נבל העל) שאתם הכי אוהבים, ותוכלו לזכות בכרטיסים לסרט <strong>אוונג׳רס: דומסדיי</strong>.</p>
-
-        <div class="contest-prize">
-          <span class="contest-prize-tag">הפרס</span>
-          <img class="contest-poster" src="images/doomsday-poster.jpg" alt="פוסטר הסרט אוונג׳רס: דומסדיי" width="300" height="444" loading="lazy">
-          <div class="contest-prize-txt">
-            <p><strong>4 זוכים, וכל אחד מקבל זוג כרטיסים</strong> לסרט אוונג׳רס: דומסדיי בפלאנט.</p>
-            <p class="contest-small">בכל סניף של פלאנט, כולל אולמות 4DX. הכרטיסים באדיבות רשת פלאנט.</p>
-            <p class="contest-small">(אנחנו לא מרוויחים שקל על הקידום הזה, אנחנו עושים את זה בשביל הכיף והמשחקיות)</p>
-          </div>
-        </div>
-
-        <ol class="contest-steps">
-          <li><b>1</b><div><strong>תציירו</strong> את הגיבור או הנבל שאתם הכי אוהבים (כן, גם נבל. לא, דוקטור דום לא מקבל בונוס).</div></li>
-          <li><b>2</b><div><strong>תספרו לנו</strong> למה דווקא הוא, ואיזה פרק של הפודקאסט הכי אהבתם. בכתב, בהודעה קולית או בסרטון. לבד או עם אבא או אמא.</div></li>
-          <li><b>3</b><div><strong>תשלחו</strong> את הפרטים בטופס כאן, ואת הציור במייל <span style="white-space:nowrap">ל-<a class="contest-mail" href="mailto:themarcuss@gmail.com?subject=%D7%AA%D7%97%D7%A8%D7%95%D7%AA%20%D7%A6%D7%99%D7%95%D7%A8%D7%99%D7%9D%20-%20">themarcuss@gmail.com</a>.</span></div></li>
-        </ol>
-        <p class="contest-note">שיפרתם את הציור עם AI? סבבה, רק תצרפו גם את הציור המקורי.</p>
-
-        <div class="contest-meta">
-          <div><span>עד מתי?</span>12.12.2026 בחצות (23:59)</div>
-          <div><span>מי שופט?</span>נועם וסול. הם בוחרים את הציורים הכי יפים והכי מיוחדים.</div>
-          <div><span>מתי מכריזים?</span>ב-13-14.12, והזוכים יקבלו מייל.</div>
-        </div>
-        <p class="contest-small">הסרט מדורג PG-13. אם הוא לא מתאים לגיל של הילד, אפשר לתת את הכרטיסים להורים (הם ישמחו, באמת). <a href="takanon.html">לתקנון התחרות</a></p>
-      </div>
-
-      <div class="contest-form-wrap">
-        <div class="signup-box contest-box">
-          <div class="contest-ok" id="contest-ok" role="status">
-            <p class="t">שלב 1 עבר!</p>
-            <p><strong>עכשיו שלב 2, הכי חשוב:</strong> תשלחו את הציור (ואם יש, גם הקלטה או סרטון) <span style="white-space:nowrap">ל-<a class="contest-mail" href="mailto:themarcuss@gmail.com">themarcuss@gmail.com</a>,</span> עם הנושא <strong id="contest-ok-subject">תחרות ציורים - השם של הילד</strong>.</p>
-            <p>בלי הציור אי אפשר לזכות.</p>
-            <a class="contest-mailbtn" id="contest-ok-mail" href="mailto:themarcuss@gmail.com">לשליחת הציור במייל</a>
-          </div>
-          <form id="cform" onsubmit="doContest(event)">
-            <h3>טופס השתתפות</h3>
-            <p class="contest-twostep">משתתפים בשני שלבים: <strong>1.</strong> ממלאים את הטופס כאן. <strong>2.</strong> שולחים את הציור במייל (אחרי השליחה נראה לכם בדיוק איך).</p>
-            <div class="contest-row contest-row-names">
-              <div>
-                <label for="c-name">השם הפרטי של הילד</label>
-                <input id="c-name" type="text" name="child" maxlength="40" autocomplete="off" required>
-              </div>
-              <div>
-                <label for="c-last">שם המשפחה</label>
-                <input id="c-last" type="text" name="last" maxlength="40" autocomplete="off" required>
-              </div>
-              <div>
-                <label for="c-age">גיל</label>
-                <input id="c-age" type="number" name="age" min="2" max="18" inputmode="numeric" required>
-              </div>
-            </div>
-            <label for="c-email">המייל של ההורה</label>
-            <input id="c-email" type="email" name="email" autocomplete="email" required>
-            <label for="c-hero">הגיבור או הנבל שציירתם</label>
-            <input id="c-hero" type="text" name="hero" maxlength="60" required>
-            <label for="c-ep">הפרק שהכי אהבתם</label>
-            <input id="c-ep" type="text" name="episode" list="c-ep-list" maxlength="60" placeholder="תתחילו להקליד ותבחרו מהרשימה" required>
-            <datalist id="c-ep-list"></datalist>
-            <label for="c-why">למה דווקא הגיבור הזה? (אפשר גם לצרף הקלטה או סרטון למייל)</label>
-            <textarea id="c-why" name="why" rows="3" maxlength="1500"></textarea>
-            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" placeholder="">
-            <label class="contest-consent"><input type="checkbox" name="consent" required> <span>הורה ממלא את הטופס ומסכים ל<a href="takanon.html" target="_blank">תקנון התחרות</a></span></label>
-            <div class="contest-warn" id="contest-warn" role="alert"></div>
-            <button type="submit" class="signup-sub">שלב 1: שליחת הטופס</button>
-            <p class="signup-priv">השליחה מצרפת גם לעדכוני הפודקאסט במייל, אפשר להסיר בכל רגע.</p>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ══ UNCLE BEN QUOTE ══ -->
   <div style="background:var(--ink);padding:48px 32px;text-align:center;margin-bottom:14px;border-bottom:4px solid var(--yellow);" data-reveal>
@@ -957,10 +877,11 @@ const APPLE = "https://podcasts.apple.com/us/podcast/%D7%92%D7%99%D7%91%D7%95%D7
 /* ── EPISODES ── */
 const CDN = "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/39898654/";
 const episodes = [
+  /* #67 */ { num:67, t:"פיטר פן", img:"images/peter_pan_cover.jpg", d:"17 דק׳", date:"דצמבר 2026", u:"Disney", spotify:true, sp:"https://open.spotify.com/episode/6IYhRFiGpQIehXqYoBfMQ4", big:true  }, /* 65 דוקטור דום עדיין לא באתר; 66 (תחרות) נמחק מספוטיפיי 16.12 */
   /* #64 */ { num:64, t:"אולטרון", img:"images/ultron_cover.jpg", d:"19 דק׳", date:"נובמבר 2026", u:"Marvel", spotify:true, sp:"https://open.spotify.com/episode/3a31KeYktkobJgjy2PxeAt", big:true  },
   /* #63 */ { num:63, t:"סופרגירל", img:"images/supergirl_cover.jpg", d:"14 דק׳", date:"נובמבר 2026", u:"DC", spotify:true, sp:"https://open.spotify.com/episode/6WhKx9C9ADDV5xUjSgoLn0", big:true  },
   /* #62 */ { num:62, t:"כוח אקשן", img:"images/action_pack_cover.jpg", d:"16 דק׳", date:"אוקטובר 2026", u:"Netflix", spotify:true, sp:"https://open.spotify.com/episode/7Bv9ja5izu6772bhxWn2Tm", big:true  },
-  /* #61 */ { num:61, t:"טרזן", img:"images/tarzan_cover.jpg", d:"18 דק׳", date:"אוקטובר 2026", u:"Disney", spotify:true, sp:"https://open.spotify.com/episode/7qL7xEalr18LrzvGgyXG5Y", big:true  },
+  /* #61 */ { num:61, t:"טרזן", img:"images/tarzan_cover.jpg", d:"18 דק׳", date:"אוקטובר 2026", u:"Disney", spotify:true, sp:"https://open.spotify.com/episode/7qL7xEalr18LrzvGgyXG5Y" },
   /* #60 */ { num:60, t:"נינג'גו", img:"images/ninjago_cover.jpg", d:"16 דק׳", date:"אוקטובר 2026", u:"LEGO Ninjago", spotify:true, sp:"https://open.spotify.com/episode/69WNi7v8NEXVebm2HS0Ooq" },
   /* #59 */ { num:59, t:"אופטימוס פריים", img:"images/optimus_prime_cover.jpg", d:"20 דק׳", date:"אוקטובר 2026", u:"Transformers", spotify:true, sp:"https://open.spotify.com/episode/3fNdUjlyKpNlW44xVFf9d5" },
   /* #58 */ { num:58, t:"קאט נואר",          img:"images/cat_noir_cover.jpg",                                                                                                    d:"15 דק׳", date:"ספטמבר 2026",  u:"Miraculous",     spotify:true, sp:"https://open.spotify.com/episode/0xeXj8VEXeWyq0D0OLf7Dm" },
